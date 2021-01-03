@@ -4,7 +4,7 @@
 | `"heal_player"` | `"heal": "10"` Amount of health to add or remove from player | Updates players health bar |
 | `"give_stamina"` | `"amt": "10"` Amount of Stamina to add or remove from player | Updates the players stamina bar|
 | `"give_money"` | `"amt": "10"` Amount of Money to add or subtract from player | Add or remove money from player |
-| `"spawn"` | `"mob": "slime"` mob spawn type based on string id. List of NPC Ids Below  `"amt": "1"` amount of mobs to spawn | Spawn npm monsters or junimos |
+| `"spawn"` | `"mob": "slime"` mob spawn type based on string id. List of NPC Ids Below  `"amt": "1"` amount of mobs to spawn | Spawn npc monsters or junimos |
 | `"buff"` | `"buffType": "greenthumb"` Add buffs via string id. List of Buff Ids Below | Apply buff to player from my custom daily buffs |
 | `"custom_buff"` | View Parameters Below | Creates a Custom Buff. |
 
