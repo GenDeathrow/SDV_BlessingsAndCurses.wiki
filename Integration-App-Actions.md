@@ -78,146 +78,40 @@
 
 
 ## Current Glowing Colors
-| Colors |
-| --- | 
-| MediumBlue | 
-| MediumOrchid | 
-| MediumPurple | 
-| MediumSeaGreen | 
-| MediumSlateBlue | 
-| MediumSpringGreen | 
-| MediumTurquoise | 
-| MediumVioletRed | 
-| MistyRose | 
-| MintCream | 
-| MediumAquamarine | 
-| Moccasin | 
-| NavajoWhite | 
-| Navy | 
-| OldLace | 
-| Olive | 
-| MidnightBlue | 
-| Maroon | 
-| LimeGreen | 
-| Linen | 
-| LemonChiffon | 
-| LightBlue | 
-| LightCoral | 
-| LightCyan | 
-| LightGoldenrodYellow | 
-| LightGreen | 
-| LightGray | 
-| Magenta | 
-| LightPink | 
-| LightSeaGreen | 
-| LightSkyBlue | 
-| LightSlateGray | 
-| LightSteelBlue | 
-| LightYellow | 
-| Lime | 
-| OliveDrab | 
-| LightSalmon | 
-| Orange | 
-| PaleGoldenrod | 
-| Orchid | 
-| Silver | 
-| SkyBlue | 
-| SlateBlue | 
-| SlateGray | 
-| Snow | 
-| SpringGreen | 
-| SteelBlue | 
-| Sienna | 
-| Tan | 
-| Thistle | 
-| Tomato | 
-| Turquoise | 
-| Violet | 
-| Wheat | 
-| White | 
-| WhiteSmoke | 
-| Teal | 
-| OrangeRed | 
-| SeaShell | 
-| SandyBrown | 
-| LawnGreen | 
-| PaleGreen | 
-| PaleTurquoise | 
-| PaleVioletRed | 
-| PapayaWhip | 
-| PeachPuff | 
-| Peru | 
-| SeaGreen | 
-| Pink | 
-| PowderBlue | 
-| Purple | 
-| Red | 
-| RosyBrown | 
-| RoyalBlue | 
-| SaddleBrown | 
-| Salmon | 
-| Plum | 
-| LavenderBlush | 
-| Ivory | 
-| Khaki | 
-| DarkGreen | 
-| DarkGray | 
-| DarkGoldenrod | 
-| DarkCyan | 
-| DarkBlue | 
-| Cyan | 
-| Lavender | 
-| Cornsilk | 
-| CornflowerBlue | 
-| Coral | 
-| Chocolate | 
-| Chartreuse | 
-| CadetBlue | 
-| BurlyWood | 
-| Brown | 
-| BlueViolet | 
-| Blue | 
-| BlanchedAlmond | 
-| Black | 
-| Bisque | 
-| Beige | 
-| Azure | 
-| Aquamarine | 
-| Aqua | 
-| AntiqueWhite | 
-| AliceBlue | 
-| Transparent | 
-| DarkKhaki | 
-| DarkMagenta | 
-| Crimson | 
-| DarkOrange | 
-| Yellow | 
-| Indigo | 
-| IndianRed | 
-| HotPink | 
-| DarkOliveGreen | 
-| GreenYellow | 
-| Green | 
-| Gray | 
-| Goldenrod | 
-| Gold | 
-| GhostWhite | 
-| Gainsboro | 
-| Fuchsia | 
-| ForestGreen | 
-| Honeydew | 
-| Firebrick | 
-| FloralWhite | 
-| DarkOrchid | 
-| DarkRed | 
-| DarkSalmon | 
-| DarkSeaGreen | 
-| DarkSlateBlue | 
-| YellowGreen | 
-| DarkTurquoise | 
-| DarkViolet | 
-| DeepPink | 
-| DeepSkyBlue | 
-| DimGray | 
-| DarkSlateGray | 
-| DodgerBlue | 
+| Colors | | | |
+| --- | --- | --- |  --- | 
+| MediumBlue | MediumOrchid | MediumPurple | MediumSeaGreen | 
+| MediumSlateBlue | MediumSpringGreen | MediumTurquoise | MediumVioletRed | 
+| MistyRose | MintCream | MediumAquamarine | Moccasin | 
+| NavajoWhite | Navy | OldLace | Olive | 
+| MidnightBlue | Maroon | LimeGreen | Linen | 
+| LemonChiffon | LightBlue | LightCoral | LightCyan | 
+| LightGoldenrodYellow | LightGreen | LightGray | Magenta | 
+| LightPink | LightSeaGreen | LightSkyBlue | LightSlateGray | 
+| LightSteelBlue | LightYellow | Lime | OliveDrab | 
+| LightSalmon | Orange | PaleGoldenrod | Orchid | 
+| Silver | SkyBlue | SlateBlue | SlateGray | 
+| Snow | SpringGreen | SteelBlue | Sienna | 
+| Tan | Thistle | Tomato | Turquoise | 
+| Violet | Wheat | White | WhiteSmoke | 
+| Teal | OrangeRed | SeaShell | SandyBrown | 
+| LawnGreen | PaleGreen | PaleTurquoise | PaleVioletRed | 
+| PapayaWhip | PeachPuff | Peru | SeaGreen | 
+| Pink | PowderBlue | Purple | Red | RosyBrown | 
+| RoyalBlue | SaddleBrown | Salmon | Plum | 
+| LavenderBlush | Ivory | Khaki | DarkGreen | 
+| DarkGray | DarkGoldenrod | DarkCyan | DarkBlue | 
+| Cyan | Lavender | Cornsilk | CornflowerBlue | 
+| Coral | Chocolate | Chartreuse | CadetBlue | 
+| BurlyWood | Brown | BlueViolet | Blue | 
+| BlanchedAlmond | Black | Bisque | Beige | 
+| Azure | Aquamarine | Aqua | AntiqueWhite | 
+| AliceBlue | Transparent | DarkKhaki | DarkMagenta | 
+| Crimson | DarkOrange | Yellow | Indigo | 
+| IndianRed | HotPink | DarkOliveGreen | GreenYellow | 
+| Green | Gray | Goldenrod | Gold | 
+| GhostWhite | Gainsboro | Fuchsia | ForestGreen | 
+| Honeydew | Firebrick | FloralWhite | DarkOrchid | 
+| DarkRed | DarkSalmon | DarkSeaGreen | DarkSlateBlue | 
+| YellowGreen | DarkTurquoise | DarkViolet | DeepPink | 
+| DeepSkyBlue | DimGray | DarkSlateGray | DodgerBlue | 
