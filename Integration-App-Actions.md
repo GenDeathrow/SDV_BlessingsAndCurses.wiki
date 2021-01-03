@@ -14,6 +14,7 @@
 
 | id | NPC |
 | --- | --- |
+| `"junimo"` | Non-hostile Junimo |
 | `"slime"` | Small Slime |
 | `"big_slime"` | Big Slime |
 | `"bug"` | Bug |
