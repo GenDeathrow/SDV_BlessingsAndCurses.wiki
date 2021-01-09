@@ -1,4 +1,13 @@
 # Command Debugs
+### Watering Service
+Water all tilled soil. 
+`    "actions": [`
+      `{`
+        `"type": "command",`
+		`"cmd": "water"`
+      `}`
+    `],`
+
 ### Mow your lawn:
 Will grow grass on every empty block on your farm. 
 `    "actions": [`
