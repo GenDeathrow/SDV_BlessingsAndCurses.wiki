@@ -7,7 +7,10 @@
 | `"spawn"` | `"mob": "slime"` mob spawn type based on string id. List of NPC Ids Below  `"amt": "1"` amount of mobs to spawn | Spawn npc monsters or junimos |
 | `"buff"` | `"buffType": "greenthumb"` Add buffs via string id. List of Buff Ids Below | Apply buff to player from my custom daily buffs |
 | `"custom_buff"` | View Parameters Below | Creates a Custom Buff. |
-
+| `"weather"` | `"weatherType": 0` 0 = Sunny Weather, 1 = Rain, 2 = Debris Weather, 3 = Lighting Storm | Allows Weather change, Will be stored in a queue, wont trigger twice in one day, and wont trigger on a festival. If more than one in the queue, it will not trigger till next day. |
+| `"screen_flash"` | `"color": "OrangeRed"`  View Colors Below | Causes the screen to flash once.  |
+| `"command"` | [View Debug Commands](https://stardewcommunitywiki.com/Modding:Debug_commands) | Runs Debug Command |
+| `"bomb_event"` | `"bombtype": "cherry"` cherry = [Cherry Bomb](https://stardewcommunitywiki.com/Cherry_Bomb), bomb = [Bomb](https://stardewcommunitywiki.com/Bomb), mega_bomb = [Mega Bomb](https://stardewcommunitywiki.com/Mega_Bomb) `"cnt": "1"` Set how many bombs you want to spawn.| Spawns one/many bombs around the player |
 
 ## List of NPC Mobs
 \* More will be added
