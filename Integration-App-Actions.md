@@ -11,6 +11,10 @@
 | `"screen_flash"` | `"color": "OrangeRed"`  View Colors Below | Causes the screen to flash once.  |
 | `"command"` | [View Debug Commands](https://stardewcommunitywiki.com/Modding:Debug_commands) | Runs Debug Command |
 | `"bomb_event"` | `"bombtype": "cherry"` cherry = [Cherry Bomb](https://stardewcommunitywiki.com/Cherry_Bomb), bomb = [Bomb](https://stardewcommunitywiki.com/Bomb), mega_bomb = [Mega Bomb](https://stardewcommunitywiki.com/Mega_Bomb) `"cnt": "1"` Set how many bombs you want to spawn.| Spawns one/many bombs around the player |
+| `"spawn_cat"` | No Parameters| Spawns a cat with the name of the person its from. |
+| `"meteor_storm"` | `"stormtype"`: `"apocalyptic"`, `"large"`, `"medium"`,or `"small"` | Spawns a Meteor Storm over you.  |
+| `"fireball_event"` | `"difficulty"`: `"insane"`, `"hard"`, `"normal"`,or `"easy"` | Spawns Fireballs all around you. They bounce of walls. |
+| `"gift"` | `"object_id"`: `"427"` Takes Object Id to spawn. [List of Object IDs under Raw Data](https://stardewcommunitywiki.com/Modding:Object_data), `"cnt"`: 1 Set how many of the items you want. | Spawns a Gift box from a player. Will not spawn inside Farmhouse |
 
 ## List of NPC Mobs
 \* More will be added
